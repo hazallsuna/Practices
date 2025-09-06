@@ -1,0 +1,15 @@
+C:\Users\Monster\Desktop\Practices\Practices\bin\Debug\net8.0\Practices.exe
+C:\Users\Monster\Desktop\Practices\Practices\bin\Debug\net8.0\Practices.deps.json
+C:\Users\Monster\Desktop\Practices\Practices\bin\Debug\net8.0\Practices.runtimeconfig.json
+C:\Users\Monster\Desktop\Practices\Practices\bin\Debug\net8.0\Practices.dll
+C:\Users\Monster\Desktop\Practices\Practices\bin\Debug\net8.0\Practices.pdb
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.AssemblyInfoInputs.cache
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.AssemblyInfo.cs
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.csproj.CoreCompileInputs.cache
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.sourcelink.json
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.dll
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\refint\Practices.dll
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.pdb
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\Practices.genruntimeconfig.cache
+C:\Users\Monster\Desktop\Practices\Practices\obj\Debug\net8.0\ref\Practices.dll
